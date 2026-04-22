@@ -1,0 +1,179 @@
+[21-Apr-2026 13:12:12 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 208
+[21-Apr-2026 18:33:16 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 172
+[21-Apr-2026 18:33:16 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:287
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 287)
+#1 C:\laragon\www\croisement_audit\fraude.php(287): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 287
+[21-Apr-2026 18:33:35 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 172
+[21-Apr-2026 18:33:35 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:287
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 287)
+#1 C:\laragon\www\croisement_audit\fraude.php(287): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 287
+[21-Apr-2026 18:40:22 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 173
+[21-Apr-2026 18:40:22 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:288
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 288)
+#1 C:\laragon\www\croisement_audit\fraude.php(288): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 288
+[21-Apr-2026 18:45:08 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 194
+[21-Apr-2026 18:51:16 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 199
+[21-Apr-2026 18:51:16 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:325
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 325)
+#1 C:\laragon\www\croisement_audit\fraude.php(325): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 325
+[21-Apr-2026 19:02:54 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 199
+[21-Apr-2026 19:02:54 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:325
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 325)
+#1 C:\laragon\www\croisement_audit\fraude.php(325): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 325
+[21-Apr-2026 19:03:21 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 194
+[21-Apr-2026 19:03:52 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 173
+[21-Apr-2026 19:03:52 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:288
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 288)
+#1 C:\laragon\www\croisement_audit\fraude.php(288): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 288
+[21-Apr-2026 19:05:14 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 173
+[21-Apr-2026 19:05:14 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:288
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 288)
+#1 C:\laragon\www\croisement_audit\fraude.php(288): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 288
+[21-Apr-2026 19:05:24 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 172
+[21-Apr-2026 19:05:24 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:287
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 287)
+#1 C:\laragon\www\croisement_audit\fraude.php(287): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 287
+[21-Apr-2026 19:12:51 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 172
+[21-Apr-2026 19:12:51 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:287
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 287)
+#1 C:\laragon\www\croisement_audit\fraude.php(287): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 287
+[21-Apr-2026 19:29:37 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 196
+[21-Apr-2026 19:29:37 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:315
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 315)
+#1 C:\laragon\www\croisement_audit\fraude.php(315): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 315
+[21-Apr-2026 19:39:57 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 205
+[21-Apr-2026 19:39:57 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:350
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 350)
+#1 C:\laragon\www\croisement_audit\fraude.php(350): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 350
+[21-Apr-2026 19:50:41 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 209
+[21-Apr-2026 19:50:41 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:354
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 354)
+#1 C:\laragon\www\croisement_audit\fraude.php(354): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 354
+[21-Apr-2026 20:00:18 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 206
+[21-Apr-2026 20:00:18 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:349
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 349)
+#1 C:\laragon\www\croisement_audit\fraude.php(349): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 349
+[21-Apr-2026 20:16:25 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 213
+[21-Apr-2026 20:16:25 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:358
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 358)
+#1 C:\laragon\www\croisement_audit\fraude.php(358): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 358
+[21-Apr-2026 20:41:05 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 145
+[21-Apr-2026 20:41:05 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:377
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 377)
+#1 C:\laragon\www\croisement_audit\fraude.php(377): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 377
+[21-Apr-2026 20:53:08 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 145
+[21-Apr-2026 20:53:08 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:377
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 377)
+#1 C:\laragon\www\croisement_audit\fraude.php(377): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 377
+[21-Apr-2026 21:10:19 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 153
+[21-Apr-2026 21:10:19 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:396
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 396)
+#1 C:\laragon\www\croisement_audit\fraude.php(396): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 396
+[22-Apr-2026 07:08:32 UTC] PHP Fatal error:  Allowed memory size of 1073741824 bytes exhausted (tried to allocate 167772160 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 157
+[22-Apr-2026 07:08:32 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:492
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 492)
+#1 C:\laragon\www\croisement_audit\fraude.php(492): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 492
+[22-Apr-2026 07:19:17 UTC] PHP Fatal error:  Allowed memory size of 1073741824 bytes exhausted (tried to allocate 167772160 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 157
+[22-Apr-2026 07:19:17 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:492
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 492)
+#1 C:\laragon\www\croisement_audit\fraude.php(492): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 492
+[22-Apr-2026 07:31:56 UTC] PHP Fatal error:  Allowed memory size of 1073741824 bytes exhausted (tried to allocate 167772160 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 157
+[22-Apr-2026 07:31:56 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:492
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 492)
+#1 C:\laragon\www\croisement_audit\fraude.php(492): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 492
+[22-Apr-2026 07:55:37 UTC] PHP Fatal error:  Allowed memory size of 1073741824 bytes exhausted (tried to allocate 167772160 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 157
+[22-Apr-2026 07:55:37 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:492
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 492)
+#1 C:\laragon\www\croisement_audit\fraude.php(492): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 492
+[22-Apr-2026 09:13:55 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 83886080 bytes) in C:\laragon\www\croisement_audit\fraude.php on line 157
+[22-Apr-2026 09:13:55 UTC] PHP Fatal error:  Uncaught ErrorException: ob_clean(): Failed to delete buffer. No buffer to delete in C:\laragon\www\croisement_audit\fraude.php:495
+Stack trace:
+#0 [internal function]: {closure}(8, 'ob_clean(): Fai...', 'C:\\laragon\\www\\...', 495)
+#1 C:\laragon\www\croisement_audit\fraude.php(495): ob_clean()
+#2 [internal function]: {closure}()
+#3 {main}
+  thrown in C:\laragon\www\croisement_audit\fraude.php on line 495
