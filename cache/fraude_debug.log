@@ -3996,3 +3996,374 @@
 [2026-04-22 09:30:10] ALERTE MEMOIRE > 500 Mo
 [2026-04-22 09:30:11] Lecture terminée. Total: 248504. Mémoire max: 906 Mo. Calcul final...
 [2026-04-22 09:30:15] Calcul final OK. Paires: 52, Similarités: 55, Même MIL+BEN: 1, Même BEN: 52
+[2026-04-22 14:34:53] Début analyse table epm_decembre_2025 - total matricules: 248504
+[2026-04-22 14:35:33] Lot 0 : 1000 lignes, curseur = 100212068555. Total mémoire: 1000, mémoire: 2 Mo
+[2026-04-22 14:36:36] Lot 1 : 1000 lignes, curseur = 100222571685. Total mémoire: 2000, mémoire: 6 Mo
+[2026-04-22 14:37:26] Lot 2 : 1000 lignes, curseur = 100234771760. Total mémoire: 3000, mémoire: 10 Mo
+[2026-04-22 14:37:28] Lot 3 : 1000 lignes, curseur = 100235500775. Total mémoire: 4000, mémoire: 14 Mo
+[2026-04-22 14:39:46] Début analyse table epm_decembre_2025 - total matricules: 248504
+[2026-04-22 14:39:47] Lot 0 : 1000 lignes, curseur = 100212068555. Total mémoire: 1000, mémoire: 2 Mo
+[2026-04-22 14:39:48] Lot 1 : 1000 lignes, curseur = 100222571685. Total mémoire: 2000, mémoire: 6 Mo
+[2026-04-22 14:39:50] Lot 2 : 1000 lignes, curseur = 100234771760. Total mémoire: 3000, mémoire: 10 Mo
+[2026-04-22 14:39:51] Lot 3 : 1000 lignes, curseur = 100235500775. Total mémoire: 4000, mémoire: 14 Mo
+[2026-04-22 14:39:52] Lot 4 : 1000 lignes, curseur = 100236134208. Total mémoire: 5000, mémoire: 16 Mo
+[2026-04-22 14:39:53] Lot 5 : 1000 lignes, curseur = 100236697010. Total mémoire: 6000, mémoire: 20 Mo
+[2026-04-22 14:39:54] Lot 6 : 1000 lignes, curseur = 100237286484. Total mémoire: 7000, mémoire: 24 Mo
+[2026-04-22 14:39:55] Lot 7 : 1000 lignes, curseur = 100237851815. Total mémoire: 8000, mémoire: 28 Mo
+[2026-04-22 14:39:56] Lot 8 : 1000 lignes, curseur = 100248265975. Total mémoire: 9000, mémoire: 32 Mo
+[2026-04-22 14:39:57] Lot 9 : 1000 lignes, curseur = 100258867065. Total mémoire: 10000, mémoire: 34 Mo
+[2026-04-22 14:39:58] Lot 10 : 1000 lignes, curseur = 100259575872. Total mémoire: 11000, mémoire: 38 Mo
+[2026-04-22 14:39:59] Lot 11 : 1000 lignes, curseur = 101234429411. Total mémoire: 12000, mémoire: 42 Mo
+[2026-04-22 14:40:00] Lot 12 : 1000 lignes, curseur = 101236211783. Total mémoire: 13000, mémoire: 46 Mo
+[2026-04-22 14:40:01] Lot 13 : 1000 lignes, curseur = 101237641121. Total mémoire: 14000, mémoire: 50 Mo
+[2026-04-22 14:40:03] Lot 14 : 1000 lignes, curseur = 101258911504. Total mémoire: 15000, mémoire: 52 Mo
+[2026-04-22 14:40:04] Lot 15 : 1000 lignes, curseur = 102222229416. Total mémoire: 16000, mémoire: 56 Mo
+[2026-04-22 14:40:05] Lot 16 : 1000 lignes, curseur = 102235050994. Total mémoire: 17000, mémoire: 60 Mo
+[2026-04-22 14:40:06] Lot 17 : 1000 lignes, curseur = 102236148613. Total mémoire: 18000, mémoire: 64 Mo
+[2026-04-22 14:40:07] Lot 18 : 1000 lignes, curseur = 102237170951. Total mémoire: 19000, mémoire: 68 Mo
+[2026-04-22 14:40:09] Lot 19 : 1000 lignes, curseur = 102248085168. Total mémoire: 20000, mémoire: 72 Mo
+[2026-04-22 14:40:10] Lot 20 : 1000 lignes, curseur = 102248665552. Total mémoire: 21000, mémoire: 74 Mo
+[2026-04-22 14:40:11] Lot 21 : 1000 lignes, curseur = 102259447690. Total mémoire: 22000, mémoire: 78 Mo
+[2026-04-22 14:40:13] Lot 22 : 1000 lignes, curseur = 103234625991. Total mémoire: 23000, mémoire: 82 Mo
+[2026-04-22 14:40:14] Lot 23 : 1000 lignes, curseur = 103235750989. Total mémoire: 24000, mémoire: 86 Mo
+[2026-04-22 14:40:16] Lot 24 : 1000 lignes, curseur = 103236969149. Total mémoire: 25000, mémoire: 88 Mo
+[2026-04-22 14:40:17] Lot 25 : 1000 lignes, curseur = 103248053320. Total mémoire: 26000, mémoire: 92 Mo
+[2026-04-22 14:40:20] Lot 26 : 1000 lignes, curseur = 103258818195. Total mémoire: 27000, mémoire: 96 Mo
+[2026-04-22 14:40:22] Lot 27 : 1000 lignes, curseur = 104221957871. Total mémoire: 28000, mémoire: 100 Mo
+[2026-04-22 14:40:26] Lot 28 : 1000 lignes, curseur = 104236018932. Total mémoire: 29000, mémoire: 102 Mo
+[2026-04-22 14:40:27] Lot 29 : 1000 lignes, curseur = 104237831418. Total mémoire: 30000, mémoire: 106 Mo
+[2026-04-22 14:40:29] Lot 30 : 1000 lignes, curseur = 104248611855. Total mémoire: 31000, mémoire: 110 Mo
+[2026-04-22 14:40:31] Lot 31 : 1000 lignes, curseur = 104259419271. Total mémoire: 32000, mémoire: 114 Mo
+[2026-04-22 14:40:32] Lot 32 : 1000 lignes, curseur = 105248111373. Total mémoire: 33000, mémoire: 122 Mo
+[2026-04-22 14:40:34] Lot 33 : 1000 lignes, curseur = 105259267888. Total mémoire: 34000, mémoire: 124 Mo
+[2026-04-22 14:40:36] Lot 34 : 1000 lignes, curseur = 106259512690. Total mémoire: 35000, mémoire: 128 Mo
+[2026-04-22 14:40:37] Lot 35 : 1000 lignes, curseur = 142608691896. Total mémoire: 36000, mémoire: 132 Mo
+[2026-04-22 14:40:39] Lot 36 : 1000 lignes, curseur = 146645674373. Total mémoire: 37000, mémoire: 134 Mo
+[2026-04-22 14:40:41] Lot 37 : 1000 lignes, curseur = 148671509774. Total mémoire: 38000, mémoire: 138 Mo
+[2026-04-22 14:40:42] Lot 38 : 1000 lignes, curseur = 150642084073. Total mémoire: 39000, mémoire: 142 Mo
+[2026-04-22 14:40:44] Lot 39 : 1000 lignes, curseur = 151738127388. Total mémoire: 40000, mémoire: 146 Mo
+[2026-04-22 14:40:46] Lot 40 : 1000 lignes, curseur = 152972528372. Total mémoire: 41000, mémoire: 150 Mo
+[2026-04-22 14:40:47] Lot 41 : 1000 lignes, curseur = 154741588609. Total mémoire: 42000, mémoire: 154 Mo
+[2026-04-22 14:40:49] Lot 42 : 1000 lignes, curseur = 155751822488. Total mémoire: 43000, mémoire: 158 Mo
+[2026-04-22 14:40:51] Lot 43 : 1000 lignes, curseur = 156754817545. Total mémoire: 44000, mémoire: 162 Mo
+[2026-04-22 14:40:53] Lot 44 : 1000 lignes, curseur = 157756655268. Total mémoire: 45000, mémoire: 166 Mo
+[2026-04-22 14:40:55] Lot 45 : 1000 lignes, curseur = 158750674589. Total mémoire: 46000, mémoire: 168 Mo
+[2026-04-22 14:40:56] Lot 46 : 1000 lignes, curseur = 158819951686. Total mémoire: 47000, mémoire: 172 Mo
+[2026-04-22 14:40:58] Lot 47 : 1000 lignes, curseur = 159783834222. Total mémoire: 48000, mémoire: 176 Mo
+[2026-04-22 14:41:01] Lot 48 : 1000 lignes, curseur = 160758409689. Total mémoire: 49000, mémoire: 180 Mo
+[2026-04-22 14:41:03] Lot 49 : 1000 lignes, curseur = 160838933635. Total mémoire: 50000, mémoire: 184 Mo
+[2026-04-22 14:41:04] Lot 50 : 1000 lignes, curseur = 161804015836. Total mémoire: 51000, mémoire: 188 Mo
+[2026-04-22 14:41:06] Lot 51 : 1000 lignes, curseur = 162799149445. Total mémoire: 52000, mémoire: 190 Mo
+[2026-04-22 14:41:08] Lot 52 : 1000 lignes, curseur = 162921925678. Total mémoire: 53000, mémoire: 194 Mo
+[2026-04-22 14:41:10] Lot 53 : 1000 lignes, curseur = 163835734689. Total mémoire: 54000, mémoire: 198 Mo
+[2026-04-22 14:41:12] Lot 54 : 1000 lignes, curseur = 164003035340. Total mémoire: 55000, mémoire: 202 Mo
+[2026-04-22 14:41:14] Lot 55 : 1000 lignes, curseur = 164850473416. Total mémoire: 56000, mémoire: 206 Mo
+[2026-04-22 14:41:16] Lot 56 : 1000 lignes, curseur = 164970137262. Total mémoire: 57000, mémoire: 210 Mo
+[2026-04-22 14:41:19] Lot 57 : 1000 lignes, curseur = 165840606168. Total mémoire: 58000, mémoire: 212 Mo
+[2026-04-22 14:41:21] Lot 58 : 1000 lignes, curseur = 165921420609. Total mémoire: 59000, mémoire: 216 Mo
+[2026-04-22 14:41:23] Lot 59 : 1000 lignes, curseur = 166828131543. Total mémoire: 60000, mémoire: 220 Mo
+[2026-04-22 14:41:25] Lot 60 : 1000 lignes, curseur = 166888714208. Total mémoire: 61000, mémoire: 224 Mo
+[2026-04-22 14:41:27] Lot 61 : 1000 lignes, curseur = 167070957606. Total mémoire: 62000, mémoire: 228 Mo
+[2026-04-22 14:41:29] Lot 62 : 1000 lignes, curseur = 167876664056. Total mémoire: 63000, mémoire: 232 Mo
+[2026-04-22 14:41:31] Lot 63 : 1000 lignes, curseur = 167975692265. Total mémoire: 64000, mémoire: 236 Mo
+[2026-04-22 14:41:34] Lot 64 : 1000 lignes, curseur = 168849358636. Total mémoire: 65000, mémoire: 238 Mo
+[2026-04-22 14:41:36] Lot 65 : 1000 lignes, curseur = 168884171330. Total mémoire: 66000, mémoire: 244 Mo
+[2026-04-22 14:41:38] Lot 66 : 1000 lignes, curseur = 168965558875. Total mémoire: 67000, mémoire: 248 Mo
+[2026-04-22 14:41:40] Lot 67 : 1000 lignes, curseur = 168991411601. Total mémoire: 68000, mémoire: 250 Mo
+[2026-04-22 14:41:43] Lot 68 : 1000 lignes, curseur = 169874233657. Total mémoire: 69000, mémoire: 254 Mo
+[2026-04-22 14:41:45] Lot 69 : 1000 lignes, curseur = 169944743058. Total mémoire: 70000, mémoire: 258 Mo
+[2026-04-22 14:41:47] Lot 70 : 1000 lignes, curseur = 169980987514. Total mémoire: 71000, mémoire: 262 Mo
+[2026-04-22 14:41:50] Lot 71 : 1000 lignes, curseur = 170846715039. Total mémoire: 72000, mémoire: 266 Mo
+[2026-04-22 14:41:52] Lot 72 : 1000 lignes, curseur = 170898022379. Total mémoire: 73000, mémoire: 270 Mo
+[2026-04-22 14:41:55] Lot 73 : 1000 lignes, curseur = 170962003377. Total mémoire: 74000, mémoire: 272 Mo
+[2026-04-22 14:41:57] Lot 74 : 1000 lignes, curseur = 170975919847. Total mémoire: 75000, mémoire: 276 Mo
+[2026-04-22 14:41:59] Lot 75 : 1000 lignes, curseur = 170995681070. Total mémoire: 76000, mémoire: 280 Mo
+[2026-04-22 14:42:02] Lot 76 : 1000 lignes, curseur = 171917517035. Total mémoire: 77000, mémoire: 284 Mo
+[2026-04-22 14:42:04] Lot 77 : 1000 lignes, curseur = 171978022504. Total mémoire: 78000, mémoire: 288 Mo
+[2026-04-22 14:42:07] Lot 78 : 1000 lignes, curseur = 172080142787. Total mémoire: 79000, mémoire: 290 Mo
+[2026-04-22 14:42:10] Lot 79 : 1000 lignes, curseur = 172897973938. Total mémoire: 80000, mémoire: 294 Mo
+[2026-04-22 14:42:12] Lot 80 : 1000 lignes, curseur = 172951091138. Total mémoire: 81000, mémoire: 298 Mo
+[2026-04-22 14:42:15] Lot 81 : 1000 lignes, curseur = 172966369042. Total mémoire: 82000, mémoire: 302 Mo
+[2026-04-22 14:42:17] Lot 82 : 1000 lignes, curseur = 172974909587. Total mémoire: 83000, mémoire: 306 Mo
+[2026-04-22 14:42:20] Lot 83 : 1000 lignes, curseur = 172984927162. Total mémoire: 84000, mémoire: 310 Mo
+[2026-04-22 14:42:22] Lot 84 : 1000 lignes, curseur = 173006553718. Total mémoire: 85000, mémoire: 312 Mo
+[2026-04-22 14:42:25] Lot 85 : 1000 lignes, curseur = 173915030759. Total mémoire: 86000, mémoire: 318 Mo
+[2026-04-22 14:42:28] Lot 86 : 1000 lignes, curseur = 173962061918. Total mémoire: 87000, mémoire: 320 Mo
+[2026-04-22 14:42:30] Lot 87 : 1000 lignes, curseur = 173971398873. Total mémoire: 88000, mémoire: 324 Mo
+[2026-04-22 14:42:33] Lot 88 : 1000 lignes, curseur = 173981856281. Total mémoire: 89000, mémoire: 328 Mo
+[2026-04-22 14:42:36] Lot 89 : 1000 lignes, curseur = 174000698028. Total mémoire: 90000, mémoire: 330 Mo
+[2026-04-22 14:42:39] Lot 90 : 1000 lignes, curseur = 174902130344. Total mémoire: 91000, mémoire: 334 Mo
+[2026-04-22 14:42:42] Lot 91 : 1000 lignes, curseur = 174960538892. Total mémoire: 92000, mémoire: 338 Mo
+[2026-04-22 14:42:45] Lot 92 : 1000 lignes, curseur = 174966965447. Total mémoire: 93000, mémoire: 342 Mo
+[2026-04-22 14:42:47] Lot 93 : 1000 lignes, curseur = 174973945003. Total mémoire: 94000, mémoire: 346 Mo
+[2026-04-22 14:42:51] Lot 94 : 1000 lignes, curseur = 174981957102. Total mémoire: 95000, mémoire: 350 Mo
+[2026-04-22 14:42:54] Lot 95 : 1000 lignes, curseur = 174991996804. Total mémoire: 96000, mémoire: 352 Mo
+[2026-04-22 14:42:56] Lot 96 : 1000 lignes, curseur = 175093730909. Total mémoire: 97000, mémoire: 356 Mo
+[2026-04-22 14:42:59] Lot 97 : 1000 lignes, curseur = 175949386396. Total mémoire: 98000, mémoire: 360 Mo
+[2026-04-22 14:43:02] Lot 98 : 1000 lignes, curseur = 175964226992. Total mémoire: 99000, mémoire: 364 Mo
+[2026-04-22 14:43:05] Lot 99 : 1000 lignes, curseur = 175971459253. Total mémoire: 100000, mémoire: 368 Mo
+[2026-04-22 14:43:08] Lot 100 : 1000 lignes, curseur = 175980311111. Total mémoire: 101000, mémoire: 370 Mo
+[2026-04-22 14:43:11] Lot 101 : 1000 lignes, curseur = 175988789113. Total mémoire: 102000, mémoire: 376 Mo
+[2026-04-22 14:43:14] Lot 102 : 1000 lignes, curseur = 176005568594. Total mémoire: 103000, mémoire: 378 Mo
+[2026-04-22 14:43:18] Lot 103 : 1000 lignes, curseur = 176940940103. Total mémoire: 104000, mémoire: 382 Mo
+[2026-04-22 14:43:21] Lot 104 : 1000 lignes, curseur = 176963005983. Total mémoire: 105000, mémoire: 386 Mo
+[2026-04-22 14:43:24] Lot 105 : 1000 lignes, curseur = 176970069304. Total mémoire: 106000, mémoire: 390 Mo
+[2026-04-22 14:43:27] Lot 106 : 1000 lignes, curseur = 176978331781. Total mémoire: 107000, mémoire: 394 Mo
+[2026-04-22 14:43:30] Lot 107 : 1000 lignes, curseur = 176985577681. Total mémoire: 108000, mémoire: 396 Mo
+[2026-04-22 14:43:33] Lot 108 : 1000 lignes, curseur = 176997043788. Total mémoire: 109000, mémoire: 400 Mo
+[2026-04-22 14:43:36] Lot 109 : 1000 lignes, curseur = 177094878190. Total mémoire: 110000, mémoire: 404 Mo
+[2026-04-22 14:43:40] Lot 110 : 1000 lignes, curseur = 177960803355. Total mémoire: 111000, mémoire: 408 Mo
+[2026-04-22 14:43:43] Lot 111 : 1000 lignes, curseur = 177965553729. Total mémoire: 112000, mémoire: 412 Mo
+[2026-04-22 14:43:46] Lot 112 : 1000 lignes, curseur = 177971310879. Total mémoire: 113000, mémoire: 414 Mo
+[2026-04-22 14:43:50] Lot 113 : 1000 lignes, curseur = 177978213037. Total mémoire: 114000, mémoire: 418 Mo
+[2026-04-22 14:43:53] Lot 114 : 1000 lignes, curseur = 177984562291. Total mémoire: 115000, mémoire: 422 Mo
+[2026-04-22 14:43:56] Lot 115 : 1000 lignes, curseur = 177993214489. Total mémoire: 116000, mémoire: 426 Mo
+[2026-04-22 14:44:00] Lot 116 : 1000 lignes, curseur = 178050524921. Total mémoire: 117000, mémoire: 430 Mo
+[2026-04-22 14:44:03] Lot 117 : 1000 lignes, curseur = 178960612465. Total mémoire: 118000, mémoire: 434 Mo
+[2026-04-22 14:44:06] Lot 118 : 1000 lignes, curseur = 178967140969. Total mémoire: 119000, mémoire: 436 Mo
+[2026-04-22 14:44:10] Lot 119 : 1000 lignes, curseur = 178973927333. Total mémoire: 120000, mémoire: 440 Mo
+[2026-04-22 14:44:13] Lot 120 : 1000 lignes, curseur = 178981766145. Total mémoire: 121000, mémoire: 444 Mo
+[2026-04-22 14:44:17] Lot 121 : 1000 lignes, curseur = 178989526448. Total mémoire: 122000, mémoire: 448 Mo
+[2026-04-22 14:44:20] Lot 122 : 1000 lignes, curseur = 179002891331. Total mémoire: 123000, mémoire: 452 Mo
+[2026-04-22 14:44:24] Lot 123 : 1000 lignes, curseur = 179905500781. Total mémoire: 124000, mémoire: 454 Mo
+[2026-04-22 14:44:27] Lot 124 : 1000 lignes, curseur = 179964328251. Total mémoire: 125000, mémoire: 458 Mo
+[2026-04-22 14:44:31] Lot 125 : 1000 lignes, curseur = 179971949017. Total mémoire: 126000, mémoire: 462 Mo
+[2026-04-22 14:44:34] Lot 126 : 1000 lignes, curseur = 179980520884. Total mémoire: 127000, mémoire: 466 Mo
+[2026-04-22 14:44:38] Lot 127 : 1000 lignes, curseur = 179987555610. Total mémoire: 128000, mémoire: 470 Mo
+[2026-04-22 14:44:42] Lot 128 : 1000 lignes, curseur = 179997062519. Total mémoire: 129000, mémoire: 472 Mo
+[2026-04-22 14:44:45] Lot 129 : 1000 lignes, curseur = 180048597205. Total mémoire: 130000, mémoire: 476 Mo
+[2026-04-22 14:44:49] Lot 130 : 1000 lignes, curseur = 180950316376. Total mémoire: 131000, mémoire: 480 Mo
+[2026-04-22 14:44:53] Lot 131 : 1000 lignes, curseur = 180967703830. Total mémoire: 132000, mémoire: 488 Mo
+[2026-04-22 14:44:56] Lot 132 : 1000 lignes, curseur = 180975729568. Total mémoire: 133000, mémoire: 492 Mo
+[2026-04-22 14:45:00] Lot 133 : 1000 lignes, curseur = 180982780256. Total mémoire: 134000, mémoire: 496 Mo
+[2026-04-22 14:45:04] Lot 134 : 1000 lignes, curseur = 180990971605. Total mémoire: 135000, mémoire: 500 Mo
+[2026-04-22 14:45:08] Lot 135 : 1000 lignes, curseur = 181005157348. Total mémoire: 136000, mémoire: 502 Mo
+[2026-04-22 14:45:11] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:12] Lot 136 : 1000 lignes, curseur = 181960141950. Total mémoire: 137000, mémoire: 506 Mo
+[2026-04-22 14:45:14] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:15] Lot 137 : 1000 lignes, curseur = 181978387246. Total mémoire: 138000, mémoire: 510 Mo
+[2026-04-22 14:45:18] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:19] Lot 138 : 1000 lignes, curseur = 181991987757. Total mémoire: 139000, mémoire: 514 Mo
+[2026-04-22 14:45:22] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:23] Lot 139 : 1000 lignes, curseur = 182006377002. Total mémoire: 140000, mémoire: 518 Mo
+[2026-04-22 14:45:26] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:27] Lot 140 : 1000 lignes, curseur = 182094259507. Total mémoire: 141000, mémoire: 520 Mo
+[2026-04-22 14:45:30] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:31] Lot 141 : 1000 lignes, curseur = 182961782542. Total mémoire: 142000, mémoire: 524 Mo
+[2026-04-22 14:45:34] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:35] Lot 142 : 1000 lignes, curseur = 182974382034. Total mémoire: 143000, mémoire: 528 Mo
+[2026-04-22 14:45:38] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:39] Lot 143 : 1000 lignes, curseur = 182983351807. Total mémoire: 144000, mémoire: 532 Mo
+[2026-04-22 14:45:42] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:43] Lot 144 : 1000 lignes, curseur = 182991829405. Total mémoire: 145000, mémoire: 536 Mo
+[2026-04-22 14:45:46] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:47] Lot 145 : 1000 lignes, curseur = 183004746367. Total mémoire: 146000, mémoire: 538 Mo
+[2026-04-22 14:45:50] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:51] Lot 146 : 1000 lignes, curseur = 183095010224. Total mémoire: 147000, mémoire: 542 Mo
+[2026-04-22 14:45:54] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:55] Lot 147 : 1000 lignes, curseur = 183975563894. Total mémoire: 148000, mémoire: 546 Mo
+[2026-04-22 14:45:58] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:45:59] Lot 148 : 1000 lignes, curseur = 183993071384. Total mémoire: 149000, mémoire: 550 Mo
+[2026-04-22 14:46:02] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:03] Lot 149 : 1000 lignes, curseur = 184034202519. Total mémoire: 150000, mémoire: 554 Mo
+[2026-04-22 14:46:06] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:07] Lot 150 : 1000 lignes, curseur = 184137326350. Total mémoire: 151000, mémoire: 556 Mo
+[2026-04-22 14:46:10] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:11] Lot 151 : 1000 lignes, curseur = 184980556545. Total mémoire: 152000, mémoire: 560 Mo
+[2026-04-22 14:46:14] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:15] Lot 152 : 1000 lignes, curseur = 185001763977. Total mémoire: 153000, mémoire: 564 Mo
+[2026-04-22 14:46:18] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:19] Lot 153 : 1000 lignes, curseur = 185093074929. Total mémoire: 154000, mémoire: 568 Mo
+[2026-04-22 14:46:23] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:23] Lot 154 : 1000 lignes, curseur = 185138093538. Total mémoire: 155000, mémoire: 572 Mo
+[2026-04-22 14:46:26] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:27] Lot 155 : 1000 lignes, curseur = 185983042956. Total mémoire: 156000, mémoire: 574 Mo
+[2026-04-22 14:46:30] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:32] Lot 156 : 1000 lignes, curseur = 186025068006. Total mémoire: 157000, mémoire: 578 Mo
+[2026-04-22 14:46:35] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:36] Lot 157 : 1000 lignes, curseur = 186093872631. Total mémoire: 158000, mémoire: 582 Mo
+[2026-04-22 14:46:39] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:40] Lot 158 : 1000 lignes, curseur = 186138070578. Total mémoire: 159000, mémoire: 586 Mo
+[2026-04-22 14:46:43] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:43] Lot 159 : 1000 lignes, curseur = 186983859452. Total mémoire: 160000, mémoire: 590 Mo
+[2026-04-22 14:46:46] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:47] Lot 160 : 1000 lignes, curseur = 187092973237. Total mémoire: 161000, mémoire: 592 Mo
+[2026-04-22 14:46:50] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:51] Lot 161 : 1000 lignes, curseur = 187137167447. Total mémoire: 162000, mémoire: 596 Mo
+[2026-04-22 14:46:54] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:55] Lot 162 : 1000 lignes, curseur = 187137771877. Total mémoire: 163000, mémoire: 600 Mo
+[2026-04-22 14:46:58] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:46:59] Lot 163 : 1000 lignes, curseur = 187168727914. Total mémoire: 164000, mémoire: 604 Mo
+[2026-04-22 14:47:02] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:03] Lot 164 : 1000 lignes, curseur = 188021796131. Total mémoire: 165000, mémoire: 608 Mo
+[2026-04-22 14:47:06] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:07] Lot 165 : 1000 lignes, curseur = 188095068517. Total mémoire: 166000, mémoire: 610 Mo
+[2026-04-22 14:47:10] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:11] Lot 166 : 1000 lignes, curseur = 188137882192. Total mémoire: 167000, mémoire: 614 Mo
+[2026-04-22 14:47:14] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:15] Lot 167 : 1000 lignes, curseur = 188180204407. Total mémoire: 168000, mémoire: 620 Mo
+[2026-04-22 14:47:18] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:19] Lot 168 : 1000 lignes, curseur = 189092961572. Total mémoire: 169000, mémoire: 622 Mo
+[2026-04-22 14:47:22] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:22] Lot 169 : 1000 lignes, curseur = 189137668670. Total mémoire: 170000, mémoire: 626 Mo
+[2026-04-22 14:47:26] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:26] Lot 170 : 1000 lignes, curseur = 189169232571. Total mémoire: 171000, mémoire: 628 Mo
+[2026-04-22 14:47:30] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:30] Lot 171 : 1000 lignes, curseur = 190065751233. Total mémoire: 172000, mémoire: 632 Mo
+[2026-04-22 14:47:34] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:34] Lot 172 : 1000 lignes, curseur = 190137910846. Total mémoire: 173000, mémoire: 636 Mo
+[2026-04-22 14:47:38] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:38] Lot 173 : 1000 lignes, curseur = 190168610033. Total mémoire: 174000, mémoire: 640 Mo
+[2026-04-22 14:47:42] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:42] Lot 174 : 1000 lignes, curseur = 190169092710. Total mémoire: 175000, mémoire: 642 Mo
+[2026-04-22 14:47:46] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:47] Lot 175 : 1000 lignes, curseur = 190169560532. Total mémoire: 176000, mémoire: 646 Mo
+[2026-04-22 14:47:50] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:51] Lot 176 : 1000 lignes, curseur = 190221844441. Total mémoire: 177000, mémoire: 650 Mo
+[2026-04-22 14:47:55] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:47:55] Lot 177 : 1000 lignes, curseur = 191137482813. Total mémoire: 178000, mémoire: 654 Mo
+[2026-04-22 14:47:59] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:00] Lot 178 : 1000 lignes, curseur = 191168873629. Total mémoire: 179000, mémoire: 658 Mo
+[2026-04-22 14:48:03] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:04] Lot 179 : 1000 lignes, curseur = 191191253044. Total mémoire: 180000, mémoire: 660 Mo
+[2026-04-22 14:48:07] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:08] Lot 180 : 1000 lignes, curseur = 192137745803. Total mémoire: 181000, mémoire: 664 Mo
+[2026-04-22 14:48:13] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:13] Lot 181 : 1000 lignes, curseur = 192160930520. Total mémoire: 182000, mémoire: 670 Mo
+[2026-04-22 14:48:17] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:18] Lot 182 : 1000 lignes, curseur = 192169187038. Total mémoire: 183000, mémoire: 672 Mo
+[2026-04-22 14:48:22] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:23] Lot 183 : 1000 lignes, curseur = 192180269488. Total mémoire: 184000, mémoire: 674 Mo
+[2026-04-22 14:48:29] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:30] Lot 184 : 1000 lignes, curseur = 192201941514. Total mémoire: 185000, mémoire: 678 Mo
+[2026-04-22 14:48:34] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:35] Lot 185 : 1000 lignes, curseur = 193137629681. Total mémoire: 186000, mémoire: 682 Mo
+[2026-04-22 14:48:39] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:40] Lot 186 : 1000 lignes, curseur = 193160726290. Total mémoire: 187000, mémoire: 686 Mo
+[2026-04-22 14:48:44] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:45] Lot 187 : 1000 lignes, curseur = 193168881768. Total mémoire: 188000, mémoire: 690 Mo
+[2026-04-22 14:48:49] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:50] Lot 188 : 1000 lignes, curseur = 193179978871. Total mémoire: 189000, mémoire: 692 Mo
+[2026-04-22 14:48:54] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:48:55] Lot 189 : 1000 lignes, curseur = 193191294731. Total mémoire: 190000, mémoire: 696 Mo
+[2026-04-22 14:48:59] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:00] Lot 190 : 1000 lignes, curseur = 193235403055. Total mémoire: 191000, mémoire: 702 Mo
+[2026-04-22 14:49:05] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:06] Lot 191 : 1000 lignes, curseur = 194160643316. Total mémoire: 192000, mémoire: 704 Mo
+[2026-04-22 14:49:10] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:11] Lot 192 : 1000 lignes, curseur = 194169613186. Total mémoire: 193000, mémoire: 708 Mo
+[2026-04-22 14:49:17] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:18] Lot 193 : 1000 lignes, curseur = 194191201043. Total mémoire: 194000, mémoire: 710 Mo
+[2026-04-22 14:49:22] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:23] Lot 194 : 1000 lignes, curseur = 194211617018. Total mémoire: 195000, mémoire: 714 Mo
+[2026-04-22 14:49:27] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:28] Lot 195 : 1000 lignes, curseur = 194248033646. Total mémoire: 196000, mémoire: 718 Mo
+[2026-04-22 14:49:32] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:33] Lot 196 : 1000 lignes, curseur = 195168798062. Total mémoire: 197000, mémoire: 722 Mo
+[2026-04-22 14:49:38] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:39] Lot 197 : 1000 lignes, curseur = 195180428564. Total mémoire: 198000, mémoire: 724 Mo
+[2026-04-22 14:49:43] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:44] Lot 198 : 1000 lignes, curseur = 195201594166. Total mémoire: 199000, mémoire: 728 Mo
+[2026-04-22 14:49:48] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:49] Lot 199 : 1000 lignes, curseur = 195221988822. Total mémoire: 200000, mémoire: 734 Mo
+[2026-04-22 14:49:54] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:49:55] Lot 200 : 1000 lignes, curseur = 195224380375. Total mémoire: 201000, mémoire: 736 Mo
+[2026-04-22 14:49:59] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:00] Lot 201 : 1000 lignes, curseur = 195236809816. Total mémoire: 202000, mémoire: 740 Mo
+[2026-04-22 14:50:06] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:07] Lot 202 : 1000 lignes, curseur = 196160940031. Total mémoire: 203000, mémoire: 742 Mo
+[2026-04-22 14:50:11] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:12] Lot 203 : 1000 lignes, curseur = 196180421772. Total mémoire: 204000, mémoire: 746 Mo
+[2026-04-22 14:50:16] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:17] Lot 204 : 1000 lignes, curseur = 196201775920. Total mémoire: 205000, mémoire: 750 Mo
+[2026-04-22 14:50:22] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:23] Lot 205 : 1000 lignes, curseur = 196212101972. Total mémoire: 206000, mémoire: 754 Mo
+[2026-04-22 14:50:27] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:28] Lot 206 : 1000 lignes, curseur = 196212205036. Total mémoire: 207000, mémoire: 756 Mo
+[2026-04-22 14:50:33] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:34] Lot 207 : 1000 lignes, curseur = 196212309009. Total mémoire: 208000, mémoire: 760 Mo
+[2026-04-22 14:50:38] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:39] Lot 208 : 1000 lignes, curseur = 196212411867. Total mémoire: 209000, mémoire: 766 Mo
+[2026-04-22 14:50:44] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:45] Lot 209 : 1000 lignes, curseur = 196222321227. Total mémoire: 210000, mémoire: 768 Mo
+[2026-04-22 14:50:50] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:50] Lot 210 : 1000 lignes, curseur = 196235686312. Total mémoire: 211000, mémoire: 772 Mo
+[2026-04-22 14:50:55] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:50:56] Lot 211 : 1000 lignes, curseur = 196248123025. Total mémoire: 212000, mémoire: 774 Mo
+[2026-04-22 14:51:01] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:02] Lot 212 : 1000 lignes, curseur = 197168922302. Total mémoire: 213000, mémoire: 778 Mo
+[2026-04-22 14:51:06] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:07] Lot 213 : 1000 lignes, curseur = 197190297260. Total mémoire: 214000, mémoire: 782 Mo
+[2026-04-22 14:51:12] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:13] Lot 214 : 1000 lignes, curseur = 197201967168. Total mémoire: 215000, mémoire: 786 Mo
+[2026-04-22 14:51:18] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:18] Lot 215 : 1000 lignes, curseur = 197222158124. Total mémoire: 216000, mémoire: 788 Mo
+[2026-04-22 14:51:22] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:23] Lot 216 : 1000 lignes, curseur = 197234513702. Total mémoire: 217000, mémoire: 792 Mo
+[2026-04-22 14:51:27] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:28] Lot 217 : 1000 lignes, curseur = 197235144707. Total mémoire: 218000, mémoire: 798 Mo
+[2026-04-22 14:51:32] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:33] Lot 218 : 1000 lignes, curseur = 197236161991. Total mémoire: 219000, mémoire: 800 Mo
+[2026-04-22 14:51:37] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:38] Lot 219 : 1000 lignes, curseur = 197237203127. Total mémoire: 220000, mémoire: 802 Mo
+[2026-04-22 14:51:43] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:43] Lot 220 : 1000 lignes, curseur = 197248233946. Total mémoire: 221000, mémoire: 806 Mo
+[2026-04-22 14:51:48] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:48] Lot 221 : 1000 lignes, curseur = 198160941403. Total mémoire: 222000, mémoire: 810 Mo
+[2026-04-22 14:51:53] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:54] Lot 222 : 1000 lignes, curseur = 198201646946. Total mémoire: 223000, mémoire: 814 Mo
+[2026-04-22 14:51:58] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:51:59] Lot 223 : 1000 lignes, curseur = 198221785055. Total mémoire: 224000, mémoire: 818 Mo
+[2026-04-22 14:52:03] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:04] Lot 224 : 1000 lignes, curseur = 198222380189. Total mémoire: 225000, mémoire: 820 Mo
+[2026-04-22 14:52:08] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:09] Lot 225 : 1000 lignes, curseur = 198234735666. Total mémoire: 226000, mémoire: 824 Mo
+[2026-04-22 14:52:13] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:14] Lot 226 : 1000 lignes, curseur = 198235767304. Total mémoire: 227000, mémoire: 830 Mo
+[2026-04-22 14:52:19] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:19] Lot 227 : 1000 lignes, curseur = 198236669202. Total mémoire: 228000, mémoire: 832 Mo
+[2026-04-22 14:52:24] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:25] Lot 228 : 1000 lignes, curseur = 198237504816. Total mémoire: 229000, mémoire: 834 Mo
+[2026-04-22 14:52:29] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:30] Lot 229 : 1000 lignes, curseur = 198248276765. Total mémoire: 230000, mémoire: 838 Mo
+[2026-04-22 14:52:34] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:35] Lot 230 : 1000 lignes, curseur = 199191379877. Total mémoire: 231000, mémoire: 844 Mo
+[2026-04-22 14:52:39] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:40] Lot 231 : 1000 lignes, curseur = 199211971361. Total mémoire: 232000, mémoire: 846 Mo
+[2026-04-22 14:52:45] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:46] Lot 232 : 1000 lignes, curseur = 199222509302. Total mémoire: 233000, mémoire: 850 Mo
+[2026-04-22 14:52:52] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:53] Lot 233 : 1000 lignes, curseur = 199234883771. Total mémoire: 234000, mémoire: 852 Mo
+[2026-04-22 14:52:58] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:52:59] Lot 234 : 1000 lignes, curseur = 199235712214. Total mémoire: 235000, mémoire: 856 Mo
+[2026-04-22 14:53:04] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:05] Lot 235 : 1000 lignes, curseur = 199236464467. Total mémoire: 236000, mémoire: 862 Mo
+[2026-04-22 14:53:11] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:12] Lot 236 : 1000 lignes, curseur = 199237182469. Total mémoire: 237000, mémoire: 864 Mo
+[2026-04-22 14:53:17] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:18] Lot 237 : 1000 lignes, curseur = 199237917144. Total mémoire: 238000, mémoire: 866 Mo
+[2026-04-22 14:53:23] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:24] Lot 238 : 1000 lignes, curseur = 199248448112. Total mémoire: 239000, mémoire: 870 Mo
+[2026-04-22 14:53:29] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:30] Lot 239 : 1000 lignes, curseur = 199259168733. Total mémoire: 240000, mémoire: 876 Mo
+[2026-04-22 14:53:36] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:36] Lot 240 : 1000 lignes, curseur = 200248371093. Total mémoire: 241000, mémoire: 878 Mo
+[2026-04-22 14:53:42] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:43] Lot 241 : 1000 lignes, curseur = 204248327357. Total mémoire: 242000, mémoire: 882 Mo
+[2026-04-22 14:53:48] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:49] Lot 242 : 1000 lignes, curseur = 267902181000. Total mémoire: 243000, mémoire: 884 Mo
+[2026-04-22 14:53:54] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:53:55] Lot 243 : 1000 lignes, curseur = 275971094800. Total mémoire: 244000, mémoire: 888 Mo
+[2026-04-22 14:54:01] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:54:02] Lot 244 : 1000 lignes, curseur = 280981874300. Total mémoire: 245000, mémoire: 894 Mo
+[2026-04-22 14:54:07] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:54:08] Lot 245 : 1000 lignes, curseur = 286221880737. Total mémoire: 246000, mémoire: 896 Mo
+[2026-04-22 14:54:13] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:54:14] Lot 246 : 1000 lignes, curseur = 295221813044. Total mémoire: 247000, mémoire: 900 Mo
+[2026-04-22 14:54:20] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:54:21] Lot 247 : 1000 lignes, curseur = 298235115822. Total mémoire: 248000, mémoire: 902 Mo
+[2026-04-22 14:54:26] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:54:27] Lot 248 : 504 lignes, curseur = NU. Total mémoire: 248504, mémoire: 906 Mo
+[2026-04-22 14:54:33] ALERTE MEMOIRE > 500 Mo
+[2026-04-22 14:54:33] Lecture terminée. Total: 248504. Mémoire max: 906 Mo. Calcul final...
+[2026-04-22 14:54:39] Calcul final OK. Paires: 52, Similarités: 55, Même MIL+BEN: 1, Même BEN: 52
