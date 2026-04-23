@@ -453,7 +453,6 @@ function bc_get_all_matricules_set($conn, string $table): array {
             return $entry['set'];
         }
     }
-
     $cols    = bc_get_table_columns($conn, $table);
     $mat_col = bc_detect_matricule_col($cols);
     if (!$mat_col) {
